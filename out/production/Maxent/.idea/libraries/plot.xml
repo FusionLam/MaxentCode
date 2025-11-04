@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="plot">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ptolemy/plot/plotmlapplet.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ptolemy/plot/plotapplet.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ptolemy/plot/plotapplication.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ptolemy/plot/plot.jar!/" />
+      <root url="jar://$PROJECT_DIR$/ptolemy/plot/pxgraphapplet.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

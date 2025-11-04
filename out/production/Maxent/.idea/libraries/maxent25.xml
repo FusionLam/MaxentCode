@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="maxent25">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ArchivedReleases/3.1.0/maxent.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

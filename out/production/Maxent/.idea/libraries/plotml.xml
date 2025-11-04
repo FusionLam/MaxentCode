@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="plotml">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ptolemy/plot/plotml/plotml.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
